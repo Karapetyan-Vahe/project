@@ -96,7 +96,7 @@ const Cart = () => {
               </div>
               <div className="flex justify-end">
                 <Link to="/paymentgateway">
-                  <button className="w-52 h-10 bg-primeColor text-white hover:bg-black duration-300">
+                  <button className="w-52 h-12 bg-primeColor text-white hover:bg-black duration-300">
                   Перейти к оформлению заказа
                   </button>
                 </Link>

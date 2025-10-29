@@ -5,8 +5,8 @@ import Product from "../Products/Product";
 import {
   newPlitka,
   newPlitka2,
-  newArrThree,
-  newArrFour,
+  newPlitka3,
+  newPlitka4,
 } from "../../../assets/images/index";
 import SampleNextArrow from "./SampleNextArrow";
 import SamplePrevArrow from "./SamplePrevArrow";
@@ -76,7 +76,7 @@ const NewArrivals = () => {
         <div className="px-2">
           <Product
             _id="100003"
-            img={newArrThree}
+            img={newPlitka3}
             productName="cloth Basket"
             price="80.00"
             color="Mixed"
@@ -87,7 +87,7 @@ const NewArrivals = () => {
         <div className="px-2">
           <Product
             _id="100004"
-            img={newArrFour}
+            img={newPlitka4}
             productName="Funny toys for babies"
             price="60.00"
             color="Mixed"
@@ -98,7 +98,7 @@ const NewArrivals = () => {
         <div className="px-2">
           <Product
             _id="100005"
-            img={newPlitka2}
+            img={newPlitka3}
             productName="Funny toys for babies"
             price="60.00"
             color="Mixed"

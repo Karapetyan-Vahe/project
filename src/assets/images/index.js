@@ -3,50 +3,50 @@ import logoLight from "./logoLight.png";
 // import bannerImgOne from "./banner/bannerImgOne.webp";
 // import bannerImgTwo from "./banner/bannerImgTwo.webp";
 // import bannerImgThree from "./banner/bannerImgThree.webp";
-import SlidereImg1 from './banner/SlidereImage1.jpg'
-import SlidereImg2 from './banner/SliderImage2.jpg'
-import SlidereImg3 from './banner/SliderImage3.jpg'
-import saleImgOne from "./sale/saleImgOne.webp";
-import saleImgTwo from "./sale/saleImgTwo.webp";
-import saleImgThree from "./sale/saleImgThree.webp";
+import SlidereImg1 from "./banner/SlidereImage1.jpg";
+import SlidereImg2 from "./banner/SliderImage2.jpg";
+import SlidereImg3 from "./banner/SliderImage3.jpeg";
+import bgInfoOne from "./sale/bgInfoOne.jpg";
+import bgInfoTwo from "./sale/bgInfoTwo.jpg";
+import bgInfoThree from "./sale/bgInfoThree.jpg";
 // ============== Products Start here ====================
 import pdf1 from "../pdf/pdf1.pdf";
 // New Arrivals
 // import newArrOne from "./products/newArrival/newArrOne.webp";
-import newPlitka from "./products/newArrival/plitka1.jpg"
-import newPlitka2 from "./products/newArrival/plitka2.jpg"
-// import newArrTwo from "./products/newArrival/newArrTwo.webp";
-import newArrThree from "./products/newArrival/newArrThree.webp";
-import newArrFour from "./products/newArrival/newArrFour.webp";
+import newPlitka from "./products/newArrival/plitka1.jpg";
+import newPlitka2 from "./products/newArrival/plitka2.jpg";
+import newPlitka3 from "./products/newArrival/plitka3.jpg";
+import newPlitka4 from "./products/newArrival/plitka4.jpg";
 
 // Nashi Raboti
 
-import nashaRabota1 from "./products_plitka/nashiRaboti/nashaRabota23.jpg"
-import nashaRabota2 from "./products_plitka/nashiRaboti/nashaRabota2.jpg"
-import nashaRabota3 from "./products_plitka/nashiRaboti/nashaRabota3.jpg"
-import nashaRabota4 from "./products_plitka/nashiRaboti/nashaRabota5.jpg"
-import nashaRabota5 from "./products_plitka/nashiRaboti/nashaRabota6.jpg"
-import nashaRabota6 from "./products_plitka/nashiRaboti/nashaRabota7.jpg"
-import nashaRabota7 from "./products_plitka/nashiRaboti/nashaRabota8.jpg"
-import nashaRabota8 from "./products_plitka/nashiRaboti/nashaRabota9.jpg"
-import nashaRabota9 from "./products_plitka/nashiRaboti/nashaRabota10.jpg"
-import nashaRabota10 from "./products_plitka/nashiRaboti/nashaRabota12.jpg"
-import nashaRabota11 from "./products_plitka/nashiRaboti/nashaRabota13.jpg"
-import nashaRabota12 from "./products_plitka/nashiRaboti/nashaRabota14.jpg"
-import nashaRabota13 from "./products_plitka/nashiRaboti/nashaRabota15.jpg"
-import nashaRabota14 from "./products_plitka/nashiRaboti/nashaRabota16.jpg"
-import nashaRabota15 from "./products_plitka/nashiRaboti/nashaRabota17.jpg"
-import nashaRabota16 from "./products_plitka/nashiRaboti/nashaRabota18.jpg"
-import nashaRabota17 from "./products_plitka/nashiRaboti/nashaRabota19.jpg"
-import nashaRabota18 from "./products_plitka/nashiRaboti/nashaRabota20.jpg"
-import nashaRabota19 from "./products_plitka/nashiRaboti/nashaRabota21.jpg"
-import nashaRabota20 from "./products_plitka/nashiRaboti/nashaRabota22.jpg"
+import nashaRabota1 from "./products_plitka/nashiRaboti/nashaRabota23.jpg";
+import nashaRabota2 from "./products_plitka/nashiRaboti/nashaRabota2.jpg";
+import nashaRabota3 from "./products_plitka/nashiRaboti/nashaRabota3.jpg";
+import nashaRabota4 from "./products_plitka/nashiRaboti/nashaRabota5.jpg";
+import nashaRabota5 from "./products_plitka/nashiRaboti/nashaRabota6.jpg";
+import nashaRabota6 from "./products_plitka/nashiRaboti/nashaRabota7.jpg";
+import nashaRabota7 from "./products_plitka/nashiRaboti/nashaRabota8.jpg";
+import nashaRabota8 from "./products_plitka/nashiRaboti/nashaRabota9.jpg";
+import nashaRabota9 from "./products_plitka/nashiRaboti/nashaRabota10.jpg";
+import nashaRabota10 from "./products_plitka/nashiRaboti/nashaRabota12.jpg";
+import nashaRabota11 from "./products_plitka/nashiRaboti/nashaRabota13.jpg";
+import nashaRabota12 from "./products_plitka/nashiRaboti/nashaRabota14.jpg";
+import nashaRabota13 from "./products_plitka/nashiRaboti/nashaRabota15.jpg";
+import nashaRabota14 from "./products_plitka/nashiRaboti/nashaRabota16.jpg";
+import nashaRabota15 from "./products_plitka/nashiRaboti/nashaRabota17.jpg";
+import nashaRabota16 from "./products_plitka/nashiRaboti/nashaRabota18.jpg";
+import nashaRabota17 from "./products_plitka/nashiRaboti/nashaRabota19.jpg";
+import nashaRabota18 from "./products_plitka/nashiRaboti/nashaRabota20.jpg";
+import nashaRabota19 from "./products_plitka/nashiRaboti/nashaRabota21.jpg";
+import nashaRabota20 from "./products_plitka/nashiRaboti/nashaRabota22.jpg";
 
 // Best Sellers
-import bestSellerOne from "./products/bestSeller/bestSellerOne.webp";
-import bestSellerTwo from "./products/bestSeller/bestSellerTwo.webp";
-import bestSellerThree from "./products/bestSeller/bestSellerThree.webp";
-import bestSellerFour from "./products/bestSeller/bestSellerFour.webp";
+import populatPlitka1 from "./products/bestSeller/populatPlitka1.jpg";
+import populatPlitka2 from "./products/bestSeller/populatPlitka2.jpg";
+import populatPlitka3 from "./products/bestSeller/populatPlitka3.jpg";
+import populatPlitka4 from "./products/bestSeller/populatPlitka4.jpg";
+
 import imprimante1 from "./products/bestSeller/imprimante1.webp";
 import imprimante2 from "./products/bestSeller/imprimante2.webp";
 import imprimante4 from "./products/bestSeller/imprimante4.webp";
@@ -75,7 +75,7 @@ import spfThree from "./products/specialOffer/spfThree.webp";
 import spfFour from "./products/specialOffer/spfFour.webp";
 
 // Year Product
-import productOfTheYear from "./products/productOfTheYear.webp";
+import bgProducts from "./products/bgProducts.jpg";
 // ============== Products End here ======================
 import paymentCard from "./payment.png";
 import emptyCart from "../images/emptyCart.png";
@@ -113,9 +113,9 @@ export {
   // bannerImgOne,
   // bannerImgTwo,
   // bannerImgThree,
-  saleImgOne,
-  saleImgTwo,
-  saleImgThree,
+  bgInfoOne,
+  bgInfoTwo,
+  bgInfoThree,
 
   // Nashi Raboti
   nashaRabota1,
@@ -143,14 +143,14 @@ export {
   // New Arrivals
   newPlitka,
   newPlitka2,
-  newArrThree,
-  newArrFour,
+  newPlitka3,
+  newPlitka4,
 
   // Best Sellers
-  bestSellerOne,
-  bestSellerTwo,
-  bestSellerThree,
-  bestSellerFour,
+  populatPlitka1,
+  populatPlitka2,
+  populatPlitka3,
+  populatPlitka4,
   imprimante1,
   imprimante2,
   imprimante4,
@@ -179,7 +179,7 @@ export {
   spfFour,
 
   // Year Product
-  productOfTheYear,
+  bgProducts,
   // ===================== Products End here ==============
   paymentCard,
   emptyCart,

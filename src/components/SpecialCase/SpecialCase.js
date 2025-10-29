@@ -29,7 +29,7 @@ const SpecialCase = () => {
           {products.length > 0 && (
             <p className="absolute top-1 right-2 bg-primeColor text-white text-xs w-4 h-4 rounded-full flex items-center justify-center font-semibold">
               {products.length}
-            </p>
+            </p>  
           )}
         </div>
       </Link>

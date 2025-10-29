@@ -60,6 +60,8 @@ const Pagination = ({ itemsPerPage }) => {
 
     setItemOffset(newOffset);
     setItemStart(newStart);
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (

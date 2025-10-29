@@ -10,31 +10,33 @@ const CustomSlide = ({ Subtext, backgroundImage, text, buttonLink, buttonText })
   <div
     style={{
       position: "relative",
-      backgroundImage: `url('${backgroundImage}')`, // Dynamic background image
+      backgroundImage: `url('${backgroundImage}')`, 
       backgroundRepeat: "no-repeat",
       backgroundSize: "cover",
+      backgroundPosition: "center",
       display: "flex",
       justifyContent: "center",
-      alignItems: "center", // Center vertically
+      alignItems: "center",
+      maxWidth: "100%",
       height: '550px',
     }}
   >
     <div className="max-w-[650px]"
       // style={{
-      //   maxWidth: "650px", // Adjust the maxWidth as needed
+      //   maxWidth: "650px", 
       // }}
     >
-      <h1 className="mb-4 text-4xl text-black font-bold"
+      <h1 className="mb-4 text-4xl text-gray-800 font-bold"
         // style={{
         //   marginBottom: "15px",
-        //   fontSize: "2.5rem", // Adjust the font size as needed
-        //   color: "#000", // Black color
+        //   fontSize: "2.5rem", 
+        //   color: "#000", 
         //   fontWeight: "700",
         // }}
       >
         {text}
       </h1>
-      <p className="mb-6 text-base text-gray-800"
+      <p className="mb-6 text-base text-white"
         // style={{
         //   marginBottom: "25px",
         //   fontSize: "1.5rem", // Adjust the font size as needed
